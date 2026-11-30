@@ -1,0 +1,1510 @@
+{
+  "collector_version": "0.1.0",
+  "legs": {
+    "arxiv": {
+      "api": "https://oaipmh.arxiv.org/oai",
+      "bytes_raw": 8673,
+      "bytes_stored": 2995,
+      "category_counts": {
+        "cs.AI": 0,
+        "cs.CL": 0,
+        "cs.LG": 1
+      },
+      "completed_at": "2026-11-30T00:26:37+00:00",
+      "date_from": "2026-11-29",
+      "date_until": "2026-11-30",
+      "file": "arxiv.jsonl.gz",
+      "metadata_prefix": "arXiv",
+      "pages": 3,
+      "rows": 1,
+      "sha256_raw": "853ca9d05a50c04233a1c69bb2a6c297f9c2f50e17774eb7ca77887727ab6be7",
+      "status": "ok"
+    },
+    "hf_cohort": {
+      "attempt_history": [],
+      "bytes_raw": 10801205,
+      "bytes_stored": 1256705,
+      "cohort_id": "hf_lifecycle_20261015_v2",
+      "coverage": {
+        "already_observed_through_discovery": 500,
+        "attempted": 1500,
+        "cohort_size": 1500,
+        "coverage": 0.9186666666666666,
+        "deferred": 0,
+        "deferred_by_reason": {},
+        "failed_by_reason": {
+          "http_error": 48,
+          "identity_mismatch": 74
+        },
+        "observed_only_through_cohort": 878,
+        "successful": 1378
+      },
+      "deferred": [],
+      "failures": [
+        {
+          "attempted_at": "2026-11-30T00:27:40+00:00",
+          "attempts": 1,
+          "hf_id": "Aktnyl/hijin-financial-specialist",
+          "http_status": 401,
+          "measured_at": "2026-11-30T00:27:43+00:00",
+          "reason": "http_error"
+        },
+        {
+          "attempted_at": "2026-11-30T00:29:31+00:00",
+          "attempts": 1,
+          "hf_id": "BAHATIBlaise/ethine",
+          "http_status": 401,
+          "measured_at": "2026-11-30T00:29:34+00:00",
+          "reason": "http_error"
+        },
+        {
+          "attempted_at": "2026-11-30T00:29:34+00:00",
+          "attempts": 1,
+          "hf_id": "BIGJUTT/KoHRM-Text-1.4B-lora-terminal-tool-jsonfix-r32-v1_gbs16384",
+          "http_status": 401,
+          "measured_at": "2026-11-30T00:29:37+00:00",
+          "reason": "http_error"
+        },
+        {
+          "attempted_at": "2026-11-30T00:29:55+00:00",
+          "attempts": 1,
+          "hf_id": "Ben-3id/FineTuneV1",
+          "http_status": 401,
+          "measured_at": "2026-11-30T00:29:58+00:00",
+          "reason": "http_error"
+        },
+        {
+          "attempted_at": "2026-11-30T00:30:14+00:00",
+          "attempts": 1,
+          "hf_id": "Brite19/AERA-Coder-Hybrid",
+          "http_status": 401,
+          "measured_at": "2026-11-30T00:30:16+00:00",
+          "reason": "http_error"
+        },
+        {
+          "attempted_at": "2026-11-30T00:30:34+00:00",
+          "attempts": 1,
+          "hf_id": "CentIo/Cent1-1B",
+          "http_status": 200,
+          "measured_at": "2026-11-30T00:30:38+00:00",
+          "reason": "identity_mismatch",
+          "response_id": "CentLabs/Cent1-1B",
+          "response_ids": {
+            "id": "CentLabs/Cent1-1B",
+            "modelId": "CentLabs/Cent1-1B"
+          }
+        },
+        {
+          "attempted_at": "2026-11-30T00:30:58+00:00",
+          "attempts": 1,
+          "hf_id": "Commener/neurosport-llm",
+          "http_status": 401,
+          "measured_at": "2026-11-30T00:31:01+00:00",
+          "reason": "http_error"
+        },
+        {
+          "attempted_at": "2026-11-30T00:31:31+00:00",
+          "attempts": 1,
+          "hf_id": "ConwayResearch/Underdog-Saluki-27B-1.0",
+          "http_status": 200,
+          "measured_at": "2026-11-30T00:31:35+00:00",
+          "reason": "identity_mismatch",
+          "response_id": "LoyalAI/Underdog-Saluki-27B-1.0",
+          "response_ids": {
+            "id": "LoyalAI/Underdog-Saluki-27B-1.0",
+            "modelId": "LoyalAI/Underdog-Saluki-27B-1.0"
+          }
+        },
+        {
+          "attempted_at": "2026-11-30T00:31:43+00:00",
+          "attempts": 1,
+          "hf_id": "Cyronius/granite-4.2-3b-uno-GGUF",
+          "http_status": 401,
+          "measured_at": "2026-11-30T00:31:46+00:00",
+          "reason": "http_error"
+        },
+        {
+          "attempted_at": "2026-11-30T00:32:19+00:00",
+          "attempts": 1,
+          "hf_id": "Devseis/endpoint-auditor-1.5b",
+          "http_status": 401,
+          "measured_at": "2026-11-30T00:32:22+00:00",
+          "reason": "http_error"
+        },
+        {
+          "attempted_at": "2026-11-30T00:32:22+00:00",
+          "attempts": 1,
+          "hf_id": "Devseis/endpoint-auditor-1.5b-q4f16_1-MLC",
+          "http_status": 401,
+          "measured_at": "2026-11-30T00:32:25+00:00",
+          "reason": "http_error"
+        },
+        {
+          "attempted_at": "2026-11-30T00:32:25+00:00",
+          "attempts": 1,
+          "hf_id": "Devseis/endpoint-auditor-1.5b-q4f32_1-MLC",
+          "http_status": 401,
+          "measured_at": "2026-11-30T00:32:28+00:00",
+          "reason": "http_error"
+        },
+        {
+          "attempted_at": "2026-11-30T00:33:13+00:00",
+          "attempts": 1,
+          "hf_id": "Furqan697/qwen35-baseline-epoch2",
+          "http_status": 401,
+          "measured_at": "2026-11-30T00:33:16+00:00",
+          "reason": "http_error"
+        },
+        {
+          "attempted_at": "2026-11-30T00:33:31+00:00",
+          "attempts": 1,
+          "hf_id": "Guts33/orpheus_finetune_16bit",
+          "http_status": 401,
+          "measured_at": "2026-11-30T00:33:35+00:00",
+          "reason": "http_error"
+        },
+        {
+          "attempted_at": "2026-11-30T00:33:37+00:00",
+          "attempts": 1,
+          "hf_id": "HYU-NLP-EVAL/qwen3-4b-rar-medicine-static-r0-matched-dense-seed11-step-020",
+          "http_status": 200,
+          "measured_at": "2026-11-30T00:33:41+00:00",
+          "reason": "identity_mismatch",
+          "response_id": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-020",
+          "response_ids": {
+            "id": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-020",
+            "modelId": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-020"
+          }
+        },
+        {
+          "attempted_at": "2026-11-30T00:33:41+00:00",
+          "attempts": 1,
+          "hf_id": "HYU-NLP-EVAL/qwen3-4b-rar-medicine-static-r0-matched-dense-seed11-step-021",
+          "http_status": 200,
+          "measured_at": "2026-11-30T00:33:44+00:00",
+          "reason": "identity_mismatch",
+          "response_id": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-021",
+          "response_ids": {
+            "id": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-021",
+            "modelId": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-021"
+          }
+        },
+        {
+          "attempted_at": "2026-11-30T00:33:44+00:00",
+          "attempts": 1,
+          "hf_id": "HYU-NLP-EVAL/qwen3-4b-rar-medicine-static-r0-matched-dense-seed11-step-022",
+          "http_status": 200,
+          "measured_at": "2026-11-30T00:33:47+00:00",
+          "reason": "identity_mismatch",
+          "response_id": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-022",
+          "response_ids": {
+            "id": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-022",
+            "modelId": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-022"
+          }
+        },
+        {
+          "attempted_at": "2026-11-30T00:33:47+00:00",
+          "attempts": 1,
+          "hf_id": "HYU-NLP-EVAL/qwen3-4b-rar-medicine-static-r0-matched-dense-seed11-step-023",
+          "http_status": 200,
+          "measured_at": "2026-11-30T00:33:50+00:00",
+          "reason": "identity_mismatch",
+          "response_id": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-023",
+          "response_ids": {
+            "id": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-023",
+            "modelId": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-023"
+          }
+        },
+        {
+          "attempted_at": "2026-11-30T00:33:50+00:00",
+          "attempts": 1,
+          "hf_id": "HYU-NLP-EVAL/qwen3-4b-rar-medicine-static-r0-matched-dense-seed11-step-024",
+          "http_status": 200,
+          "measured_at": "2026-11-30T00:33:53+00:00",
+          "reason": "identity_mismatch",
+          "response_id": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-024",
+          "response_ids": {
+            "id": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-024",
+            "modelId": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-024"
+          }
+        },
+        {
+          "attempted_at": "2026-11-30T00:33:53+00:00",
+          "attempts": 1,
+          "hf_id": "HYU-NLP-EVAL/qwen3-4b-rar-medicine-static-r0-matched-dense-seed11-step-025",
+          "http_status": 200,
+          "measured_at": "2026-11-30T00:33:56+00:00",
+          "reason": "identity_mismatch",
+          "response_id": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-025",
+          "response_ids": {
+            "id": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-025",
+            "modelId": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-025"
+          }
+        },
+        {
+          "attempted_at": "2026-11-30T00:33:56+00:00",
+          "attempts": 1,
+          "hf_id": "HYU-NLP-EVAL/qwen3-4b-rar-medicine-static-r0-matched-dense-seed11-step-026",
+          "http_status": 200,
+          "measured_at": "2026-11-30T00:33:59+00:00",
+          "reason": "identity_mismatch",
+          "response_id": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-026",
+          "response_ids": {
+            "id": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-026",
+            "modelId": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-026"
+          }
+        },
+        {
+          "attempted_at": "2026-11-30T00:33:59+00:00",
+          "attempts": 1,
+          "hf_id": "HYU-NLP-EVAL/qwen3-4b-rar-medicine-static-r0-matched-dense-seed11-step-027",
+          "http_status": 200,
+          "measured_at": "2026-11-30T00:34:02+00:00",
+          "reason": "identity_mismatch",
+          "response_id": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-027",
+          "response_ids": {
+            "id": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-027",
+            "modelId": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-027"
+          }
+        },
+        {
+          "attempted_at": "2026-11-30T00:34:02+00:00",
+          "attempts": 1,
+          "hf_id": "HYU-NLP-EVAL/qwen3-4b-rar-medicine-static-r0-matched-dense-seed11-step-028",
+          "http_status": 200,
+          "measured_at": "2026-11-30T00:34:05+00:00",
+          "reason": "identity_mismatch",
+          "response_id": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-028",
+          "response_ids": {
+            "id": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-028",
+            "modelId": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-028"
+          }
+        },
+        {
+          "attempted_at": "2026-11-30T00:34:05+00:00",
+          "attempts": 1,
+          "hf_id": "HYU-NLP-EVAL/qwen3-4b-rar-medicine-static-r0-matched-dense-seed11-step-029",
+          "http_status": 200,
+          "measured_at": "2026-11-30T00:34:08+00:00",
+          "reason": "identity_mismatch",
+          "response_id": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-029",
+          "response_ids": {
+            "id": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-029",
+            "modelId": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-029"
+          }
+        },
+        {
+          "attempted_at": "2026-11-30T00:34:08+00:00",
+          "attempts": 1,
+          "hf_id": "HYU-NLP-EVAL/qwen3-4b-rar-medicine-static-r0-matched-dense-seed11-step-030",
+          "http_status": 200,
+          "measured_at": "2026-11-30T00:34:11+00:00",
+          "reason": "identity_mismatch",
+          "response_id": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-030",
+          "response_ids": {
+            "id": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-030",
+            "modelId": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-030"
+          }
+        },
+        {
+          "attempted_at": "2026-11-30T00:34:11+00:00",
+          "attempts": 1,
+          "hf_id": "HYU-NLP-EVAL/qwen3-4b-rar-medicine-static-r0-matched-dense-seed11-step-031",
+          "http_status": 200,
+          "measured_at": "2026-11-30T00:34:14+00:00",
+          "reason": "identity_mismatch",
+          "response_id": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-031",
+          "response_ids": {
+            "id": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-031",
+            "modelId": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-031"
+          }
+        },
+        {
+          "attempted_at": "2026-11-30T00:34:14+00:00",
+          "attempts": 1,
+          "hf_id": "HYU-NLP-EVAL/qwen3-4b-rar-medicine-static-r0-matched-dense-seed11-step-032",
+          "http_status": 200,
+          "measured_at": "2026-11-30T00:34:17+00:00",
+          "reason": "identity_mismatch",
+          "response_id": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-032",
+          "response_ids": {
+            "id": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-032",
+            "modelId": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-032"
+          }
+        },
+        {
+          "attempted_at": "2026-11-30T00:34:17+00:00",
+          "attempts": 1,
+          "hf_id": "HYU-NLP-EVAL/qwen3-4b-rar-medicine-static-r0-matched-dense-seed11-step-033",
+          "http_status": 200,
+          "measured_at": "2026-11-30T00:34:20+00:00",
+          "reason": "identity_mismatch",
+          "response_id": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-033",
+          "response_ids": {
+            "id": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-033",
+            "modelId": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-033"
+          }
+        },
+        {
+          "attempted_at": "2026-11-30T00:34:20+00:00",
+          "attempts": 1,
+          "hf_id": "HYU-NLP-EVAL/qwen3-4b-rar-medicine-static-r0-matched-dense-seed11-step-034",
+          "http_status": 200,
+          "measured_at": "2026-11-30T00:34:23+00:00",
+          "reason": "identity_mismatch",
+          "response_id": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-034",
+          "response_ids": {
+            "id": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-034",
+            "modelId": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-034"
+          }
+        },
+        {
+          "attempted_at": "2026-11-30T00:34:23+00:00",
+          "attempts": 1,
+          "hf_id": "HYU-NLP-EVAL/qwen3-4b-rar-medicine-static-r0-matched-dense-seed11-step-035",
+          "http_status": 200,
+          "measured_at": "2026-11-30T00:34:26+00:00",
+          "reason": "identity_mismatch",
+          "response_id": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-035",
+          "response_ids": {
+            "id": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-035",
+            "modelId": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-035"
+          }
+        },
+        {
+          "attempted_at": "2026-11-30T00:34:26+00:00",
+          "attempts": 1,
+          "hf_id": "HYU-NLP-EVAL/qwen3-4b-rar-medicine-static-r0-matched-dense-seed11-step-036",
+          "http_status": 200,
+          "measured_at": "2026-11-30T00:34:29+00:00",
+          "reason": "identity_mismatch",
+          "response_id": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-036",
+          "response_ids": {
+            "id": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-036",
+            "modelId": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-036"
+          }
+        },
+        {
+          "attempted_at": "2026-11-30T00:34:29+00:00",
+          "attempts": 1,
+          "hf_id": "HYU-NLP-EVAL/qwen3-4b-rar-medicine-static-r0-matched-dense-seed11-step-037",
+          "http_status": 200,
+          "measured_at": "2026-11-30T00:34:32+00:00",
+          "reason": "identity_mismatch",
+          "response_id": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-037",
+          "response_ids": {
+            "id": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-037",
+            "modelId": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-037"
+          }
+        },
+        {
+          "attempted_at": "2026-11-30T00:34:32+00:00",
+          "attempts": 1,
+          "hf_id": "HYU-NLP-EVAL/qwen3-4b-rar-medicine-static-r0-matched-dense-seed11-step-038",
+          "http_status": 200,
+          "measured_at": "2026-11-30T00:34:35+00:00",
+          "reason": "identity_mismatch",
+          "response_id": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-038",
+          "response_ids": {
+            "id": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-038",
+            "modelId": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-038"
+          }
+        },
+        {
+          "attempted_at": "2026-11-30T00:34:35+00:00",
+          "attempts": 1,
+          "hf_id": "HYU-NLP-EVAL/qwen3-4b-rar-medicine-static-r0-matched-dense-seed11-step-039",
+          "http_status": 200,
+          "measured_at": "2026-11-30T00:34:38+00:00",
+          "reason": "identity_mismatch",
+          "response_id": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-039",
+          "response_ids": {
+            "id": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-039",
+            "modelId": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-039"
+          }
+        },
+        {
+          "attempted_at": "2026-11-30T00:34:38+00:00",
+          "attempts": 1,
+          "hf_id": "HYU-NLP-EVAL/qwen3-4b-rar-medicine-static-r0-matched-dense-seed11-step-040",
+          "http_status": 200,
+          "measured_at": "2026-11-30T00:34:41+00:00",
+          "reason": "identity_mismatch",
+          "response_id": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-040",
+          "response_ids": {
+            "id": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-040",
+            "modelId": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-040"
+          }
+        },
+        {
+          "attempted_at": "2026-11-30T00:34:41+00:00",
+          "attempts": 1,
+          "hf_id": "HYU-NLP-EVAL/qwen3-4b-rar-medicine-static-r0-matched-dense-seed11-step-041",
+          "http_status": 200,
+          "measured_at": "2026-11-30T00:34:44+00:00",
+          "reason": "identity_mismatch",
+          "response_id": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-041",
+          "response_ids": {
+            "id": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-041",
+            "modelId": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-041"
+          }
+        },
+        {
+          "attempted_at": "2026-11-30T00:34:44+00:00",
+          "attempts": 1,
+          "hf_id": "HYU-NLP-EVAL/qwen3-4b-rar-medicine-static-r0-matched-dense-seed11-step-042",
+          "http_status": 200,
+          "measured_at": "2026-11-30T00:34:47+00:00",
+          "reason": "identity_mismatch",
+          "response_id": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-042",
+          "response_ids": {
+            "id": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-042",
+            "modelId": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-042"
+          }
+        },
+        {
+          "attempted_at": "2026-11-30T00:34:47+00:00",
+          "attempts": 1,
+          "hf_id": "HYU-NLP-EVAL/qwen3-4b-rar-medicine-static-r0-matched-dense-seed11-step-043",
+          "http_status": 200,
+          "measured_at": "2026-11-30T00:34:50+00:00",
+          "reason": "identity_mismatch",
+          "response_id": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-043",
+          "response_ids": {
+            "id": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-043",
+            "modelId": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-043"
+          }
+        },
+        {
+          "attempted_at": "2026-11-30T00:34:50+00:00",
+          "attempts": 1,
+          "hf_id": "HYU-NLP-EVAL/qwen3-4b-rar-medicine-static-r0-matched-dense-seed11-step-044",
+          "http_status": 200,
+          "measured_at": "2026-11-30T00:34:53+00:00",
+          "reason": "identity_mismatch",
+          "response_id": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-044",
+          "response_ids": {
+            "id": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-044",
+            "modelId": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-044"
+          }
+        },
+        {
+          "attempted_at": "2026-11-30T00:34:53+00:00",
+          "attempts": 1,
+          "hf_id": "HYU-NLP-EVAL/qwen3-4b-rar-medicine-static-r0-matched-dense-seed11-step-045",
+          "http_status": 200,
+          "measured_at": "2026-11-30T00:34:56+00:00",
+          "reason": "identity_mismatch",
+          "response_id": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-045",
+          "response_ids": {
+            "id": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-045",
+            "modelId": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-045"
+          }
+        },
+        {
+          "attempted_at": "2026-11-30T00:34:56+00:00",
+          "attempts": 1,
+          "hf_id": "HYU-NLP-EVAL/qwen3-4b-rar-medicine-static-r0-matched-dense-seed11-step-046",
+          "http_status": 200,
+          "measured_at": "2026-11-30T00:34:59+00:00",
+          "reason": "identity_mismatch",
+          "response_id": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-046",
+          "response_ids": {
+            "id": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-046",
+            "modelId": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-046"
+          }
+        },
+        {
+          "attempted_at": "2026-11-30T00:34:59+00:00",
+          "attempts": 1,
+          "hf_id": "HYU-NLP-EVAL/qwen3-4b-rar-medicine-static-r0-matched-dense-seed11-step-047",
+          "http_status": 200,
+          "measured_at": "2026-11-30T00:35:02+00:00",
+          "reason": "identity_mismatch",
+          "response_id": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-047",
+          "response_ids": {
+            "id": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-047",
+            "modelId": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-047"
+          }
+        },
+        {
+          "attempted_at": "2026-11-30T00:35:02+00:00",
+          "attempts": 1,
+          "hf_id": "HYU-NLP-EVAL/qwen3-4b-rar-medicine-static-r0-matched-dense-seed11-step-048",
+          "http_status": 200,
+          "measured_at": "2026-11-30T00:35:05+00:00",
+          "reason": "identity_mismatch",
+          "response_id": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-048",
+          "response_ids": {
+            "id": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-048",
+            "modelId": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-048"
+          }
+        },
+        {
+          "attempted_at": "2026-11-30T00:35:05+00:00",
+          "attempts": 1,
+          "hf_id": "HYU-NLP-EVAL/qwen3-4b-rar-medicine-static-r0-matched-dense-seed11-step-049",
+          "http_status": 200,
+          "measured_at": "2026-11-30T00:35:08+00:00",
+          "reason": "identity_mismatch",
+          "response_id": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-049",
+          "response_ids": {
+            "id": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-049",
+            "modelId": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-049"
+          }
+        },
+        {
+          "attempted_at": "2026-11-30T00:35:08+00:00",
+          "attempts": 1,
+          "hf_id": "HYU-NLP-EVAL/qwen3-4b-rar-medicine-static-r0-matched-dense-seed11-step-050",
+          "http_status": 200,
+          "measured_at": "2026-11-30T00:35:11+00:00",
+          "reason": "identity_mismatch",
+          "response_id": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-050",
+          "response_ids": {
+            "id": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-050",
+            "modelId": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-050"
+          }
+        },
+        {
+          "attempted_at": "2026-11-30T00:35:11+00:00",
+          "attempts": 1,
+          "hf_id": "HYU-NLP-EVAL/qwen3-4b-rar-medicine-static-r0-matched-dense-seed11-step-051",
+          "http_status": 200,
+          "measured_at": "2026-11-30T00:35:14+00:00",
+          "reason": "identity_mismatch",
+          "response_id": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-051",
+          "response_ids": {
+            "id": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-051",
+            "modelId": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-051"
+          }
+        },
+        {
+          "attempted_at": "2026-11-30T00:35:14+00:00",
+          "attempts": 1,
+          "hf_id": "HYU-NLP-EVAL/qwen3-4b-rar-medicine-static-r0-matched-dense-seed11-step-052",
+          "http_status": 200,
+          "measured_at": "2026-11-30T00:35:17+00:00",
+          "reason": "identity_mismatch",
+          "response_id": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-052",
+          "response_ids": {
+            "id": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-052",
+            "modelId": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-052"
+          }
+        },
+        {
+          "attempted_at": "2026-11-30T00:35:17+00:00",
+          "attempts": 1,
+          "hf_id": "HYU-NLP-EVAL/qwen3-4b-rar-medicine-static-r0-matched-dense-seed11-step-053",
+          "http_status": 200,
+          "measured_at": "2026-11-30T00:35:20+00:00",
+          "reason": "identity_mismatch",
+          "response_id": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-053",
+          "response_ids": {
+            "id": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-053",
+            "modelId": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-053"
+          }
+        },
+        {
+          "attempted_at": "2026-11-30T00:35:20+00:00",
+          "attempts": 1,
+          "hf_id": "HYU-NLP-EVAL/qwen3-4b-rar-medicine-static-r0-matched-dense-seed11-step-054",
+          "http_status": 200,
+          "measured_at": "2026-11-30T00:35:23+00:00",
+          "reason": "identity_mismatch",
+          "response_id": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-054",
+          "response_ids": {
+            "id": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-054",
+            "modelId": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-054"
+          }
+        },
+        {
+          "attempted_at": "2026-11-30T00:35:23+00:00",
+          "attempts": 1,
+          "hf_id": "HYU-NLP-EVAL/qwen3-4b-rar-medicine-static-r0-matched-dense-seed11-step-055",
+          "http_status": 200,
+          "measured_at": "2026-11-30T00:35:26+00:00",
+          "reason": "identity_mismatch",
+          "response_id": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-055",
+          "response_ids": {
+            "id": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-055",
+            "modelId": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-055"
+          }
+        },
+        {
+          "attempted_at": "2026-11-30T00:35:26+00:00",
+          "attempts": 1,
+          "hf_id": "HYU-NLP-EVAL/qwen3-4b-rar-medicine-static-r0-matched-dense-seed11-step-056",
+          "http_status": 200,
+          "measured_at": "2026-11-30T00:35:29+00:00",
+          "reason": "identity_mismatch",
+          "response_id": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-056",
+          "response_ids": {
+            "id": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-056",
+            "modelId": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-056"
+          }
+        },
+        {
+          "attempted_at": "2026-11-30T00:35:29+00:00",
+          "attempts": 1,
+          "hf_id": "HYU-NLP-EVAL/qwen3-4b-rar-medicine-static-r0-matched-dense-seed11-step-057",
+          "http_status": 200,
+          "measured_at": "2026-11-30T00:35:32+00:00",
+          "reason": "identity_mismatch",
+          "response_id": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-057",
+          "response_ids": {
+            "id": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-057",
+            "modelId": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-057"
+          }
+        },
+        {
+          "attempted_at": "2026-11-30T00:35:32+00:00",
+          "attempts": 1,
+          "hf_id": "HYU-NLP-EVAL/qwen3-4b-rar-medicine-static-r0-matched-dense-seed11-step-058",
+          "http_status": 200,
+          "measured_at": "2026-11-30T00:35:35+00:00",
+          "reason": "identity_mismatch",
+          "response_id": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-058",
+          "response_ids": {
+            "id": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-058",
+            "modelId": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-058"
+          }
+        },
+        {
+          "attempted_at": "2026-11-30T00:35:35+00:00",
+          "attempts": 1,
+          "hf_id": "HYU-NLP-EVAL/qwen3-4b-rar-medicine-static-r0-matched-dense-seed11-step-059",
+          "http_status": 200,
+          "measured_at": "2026-11-30T00:35:38+00:00",
+          "reason": "identity_mismatch",
+          "response_id": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-059",
+          "response_ids": {
+            "id": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-059",
+            "modelId": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-059"
+          }
+        },
+        {
+          "attempted_at": "2026-11-30T00:35:38+00:00",
+          "attempts": 1,
+          "hf_id": "HYU-NLP-EVAL/qwen3-4b-rar-medicine-static-r0-matched-dense-seed11-step-060",
+          "http_status": 200,
+          "measured_at": "2026-11-30T00:35:41+00:00",
+          "reason": "identity_mismatch",
+          "response_id": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-060",
+          "response_ids": {
+            "id": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-060",
+            "modelId": "HYU-NLP-EVAL/20260928_rar-medicine_static_qwen3-4b_matched_dense_impl-verl_s11_step-060"
+          }
+        },
+        {
+          "attempted_at": "2026-11-30T00:37:26+00:00",
+          "attempts": 1,
+          "hf_id": "KarlKinda/Qwen3.8-27B-MeroMero-distill-20260910-030628-9d3440",
+          "http_status": 401,
+          "measured_at": "2026-11-30T00:37:29+00:00",
+          "reason": "http_error"
+        },
+        {
+          "attempted_at": "2026-11-30T00:37:35+00:00",
+          "attempts": 1,
+          "hf_id": "KilaAI/kila-coder-1.5b-GGUF",
+          "http_status": 401,
+          "measured_at": "2026-11-30T00:37:38+00:00",
+          "reason": "http_error"
+        },
+        {
+          "attempted_at": "2026-11-30T00:37:38+00:00",
+          "attempts": 1,
+          "hf_id": "KilaAI/kila-coder-1.5b-lora",
+          "http_status": 401,
+          "measured_at": "2026-11-30T00:37:41+00:00",
+          "reason": "http_error"
+        },
+        {
+          "attempted_at": "2026-11-30T00:41:32+00:00",
+          "attempts": 1,
+          "hf_id": "POTENTIUM22/potentium-wealth-v2",
+          "http_status": 401,
+          "measured_at": "2026-11-30T00:41:35+00:00",
+          "reason": "http_error"
+        },
+        {
+          "attempted_at": "2026-11-30T00:41:35+00:00",
+          "attempts": 1,
+          "hf_id": "PSAISASasda/apeiron-1.0-lora",
+          "http_status": 200,
+          "measured_at": "2026-11-30T00:41:38+00:00",
+          "reason": "identity_mismatch",
+          "response_id": "forever-ai/apeiron-1.0-lora",
+          "response_ids": {
+            "id": "forever-ai/apeiron-1.0-lora",
+            "modelId": "forever-ai/apeiron-1.0-lora"
+          }
+        },
+        {
+          "attempted_at": "2026-11-30T00:42:05+00:00",
+          "attempts": 1,
+          "hf_id": "Rajat110704/qwen3.5-4b-artha-router",
+          "http_status": 401,
+          "measured_at": "2026-11-30T00:42:08+00:00",
+          "reason": "http_error"
+        },
+        {
+          "attempted_at": "2026-11-30T00:42:14+00:00",
+          "attempts": 1,
+          "hf_id": "RaunakSaha/Orca2.0",
+          "http_status": 401,
+          "measured_at": "2026-11-30T00:42:17+00:00",
+          "reason": "http_error"
+        },
+        {
+          "attempted_at": "2026-11-30T00:43:53+00:00",
+          "attempts": 1,
+          "hf_id": "SolenopsisCampo/Xing4.0-29B-A4B-GGUF",
+          "http_status": 200,
+          "measured_at": "2026-11-30T00:43:56+00:00",
+          "reason": "identity_mismatch",
+          "response_id": "Venastine-Research/Xing4.0-29B-A4B-GGUF",
+          "response_ids": {
+            "id": "Venastine-Research/Xing4.0-29B-A4B-GGUF",
+            "modelId": "Venastine-Research/Xing4.0-29B-A4B-GGUF"
+          }
+        },
+        {
+          "attempted_at": "2026-11-30T00:44:56+00:00",
+          "attempts": 1,
+          "hf_id": "Tree-AI-lab/kouman-IA-1b",
+          "http_status": 401,
+          "measured_at": "2026-11-30T00:44:59+00:00",
+          "reason": "http_error"
+        },
+        {
+          "attempted_at": "2026-11-30T00:44:59+00:00",
+          "attempts": 1,
+          "hf_id": "Tree-AI-lab/kouman-IA-1b-R1",
+          "http_status": 401,
+          "measured_at": "2026-11-30T00:45:02+00:00",
+          "reason": "http_error"
+        },
+        {
+          "attempted_at": "2026-11-30T00:45:38+00:00",
+          "attempts": 1,
+          "hf_id": "YONKWd/Spexcon-S1-v0.5-Pilot",
+          "http_status": 200,
+          "measured_at": "2026-11-30T00:45:41+00:00",
+          "reason": "identity_mismatch",
+          "response_id": "menacing-aura/Spexcon-S1-v0.5-Pilot",
+          "response_ids": {
+            "id": "menacing-aura/Spexcon-S1-v0.5-Pilot",
+            "modelId": "menacing-aura/Spexcon-S1-v0.5-Pilot"
+          }
+        },
+        {
+          "attempted_at": "2026-11-30T00:45:47+00:00",
+          "attempts": 1,
+          "hf_id": "YiMConsulting/n-atlas-tiv-lora-smoke-v1",
+          "http_status": 401,
+          "measured_at": "2026-11-30T00:45:50+00:00",
+          "reason": "http_error"
+        },
+        {
+          "attempted_at": "2026-11-30T00:48:08+00:00",
+          "attempts": 1,
+          "hf_id": "artemyatsyuk/qwen2.5-0.5b-distill-codex-lora",
+          "http_status": 401,
+          "measured_at": "2026-11-30T00:48:11+00:00",
+          "reason": "http_error"
+        },
+        {
+          "attempted_at": "2026-11-30T00:48:11+00:00",
+          "attempts": 1,
+          "hf_id": "artnfull/connectailap-artnfull-v1",
+          "http_status": 200,
+          "measured_at": "2026-11-30T00:48:14+00:00",
+          "reason": "identity_mismatch",
+          "response_id": "artnfull/connectailab-artnfull-v1",
+          "response_ids": {
+            "id": "artnfull/connectailab-artnfull-v1",
+            "modelId": "artnfull/connectailab-artnfull-v1"
+          }
+        },
+        {
+          "attempted_at": "2026-11-30T00:48:17+00:00",
+          "attempts": 1,
+          "hf_id": "ashwaaaaa/aleph-alpha-kolibri-1-tt",
+          "http_status": 200,
+          "measured_at": "2026-11-30T00:48:20+00:00",
+          "reason": "identity_mismatch",
+          "response_id": "apande-TT/aleph-alpha-kolibri-1-tt",
+          "response_ids": {
+            "id": "apande-TT/aleph-alpha-kolibri-1-tt",
+            "modelId": "apande-TT/aleph-alpha-kolibri-1-tt"
+          }
+        },
+        {
+          "attempted_at": "2026-11-30T00:48:38+00:00",
+          "attempts": 1,
+          "hf_id": "autotrust/JEV-27B",
+          "http_status": 200,
+          "measured_at": "2026-11-30T00:48:41+00:00",
+          "reason": "identity_mismatch",
+          "response_id": "autotrust/AutoTrust-Decider-Pro-27B",
+          "response_ids": {
+            "id": "autotrust/AutoTrust-Decider-Pro-27B",
+            "modelId": "autotrust/AutoTrust-Decider-Pro-27B"
+          }
+        },
+        {
+          "attempted_at": "2026-11-30T00:48:41+00:00",
+          "attempts": 1,
+          "hf_id": "autotrust/JEV-9B",
+          "http_status": 200,
+          "measured_at": "2026-11-30T00:48:44+00:00",
+          "reason": "identity_mismatch",
+          "response_id": "autotrust/AutoTrust-Decider-Mini-9B",
+          "response_ids": {
+            "id": "autotrust/AutoTrust-Decider-Mini-9B",
+            "modelId": "autotrust/AutoTrust-Decider-Mini-9B"
+          }
+        },
+        {
+          "attempted_at": "2026-11-30T00:48:53+00:00",
+          "attempts": 1,
+          "hf_id": "azinamotoe/HmarBERT-mini-causal",
+          "http_status": 401,
+          "measured_at": "2026-11-30T00:48:56+00:00",
+          "reason": "http_error"
+        },
+        {
+          "attempted_at": "2026-11-30T00:50:38+00:00",
+          "attempts": 1,
+          "hf_id": "cuong1692001/Terminal-complete_16k",
+          "http_status": 200,
+          "measured_at": "2026-11-30T00:50:41+00:00",
+          "reason": "identity_mismatch",
+          "response_id": "cuong1692001/Terminal-complete-16k",
+          "response_ids": {
+            "id": "cuong1692001/Terminal-complete-16k",
+            "modelId": "cuong1692001/Terminal-complete-16k"
+          }
+        },
+        {
+          "attempted_at": "2026-11-30T00:51:17+00:00",
+          "attempts": 1,
+          "hf_id": "deer-sec/StagAI-CyberSecurity-26B-A4B-v2-FP16-GGUF",
+          "http_status": 401,
+          "measured_at": "2026-11-30T00:51:20+00:00",
+          "reason": "http_error"
+        },
+        {
+          "attempted_at": "2026-11-30T00:51:23+00:00",
+          "attempts": 1,
+          "hf_id": "deer-sec/StagAI-CyberSecurity-26B-A4B-v2-Q4_K_M-GGUF",
+          "http_status": 401,
+          "measured_at": "2026-11-30T00:51:26+00:00",
+          "reason": "http_error"
+        },
+        {
+          "attempted_at": "2026-11-30T00:51:29+00:00",
+          "attempts": 1,
+          "hf_id": "deer-sec/StagAI-CyberSecurity-26B-A4B-v2-Q8_0-GGUF",
+          "http_status": 401,
+          "measured_at": "2026-11-30T00:51:32+00:00",
+          "reason": "http_error"
+        },
+        {
+          "attempted_at": "2026-11-30T00:51:32+00:00",
+          "attempts": 1,
+          "hf_id": "deniscartin/dravenneflm-v3",
+          "http_status": 401,
+          "measured_at": "2026-11-30T00:51:35+00:00",
+          "reason": "http_error"
+        },
+        {
+          "attempted_at": "2026-11-30T00:52:23+00:00",
+          "attempts": 1,
+          "hf_id": "dokoomae/MiniCPM5-1B-CMoE-e8s2a2",
+          "http_status": 401,
+          "measured_at": "2026-11-30T00:52:26+00:00",
+          "reason": "http_error"
+        },
+        {
+          "attempted_at": "2026-11-30T00:53:20+00:00",
+          "attempts": 1,
+          "hf_id": "flash-texter-lora/flash-texter-lora",
+          "http_status": 200,
+          "measured_at": "2026-11-30T00:53:23+00:00",
+          "reason": "identity_mismatch",
+          "response_id": "nanotechaicent/flash-texter-lora",
+          "response_ids": {
+            "id": "nanotechaicent/flash-texter-lora",
+            "modelId": "nanotechaicent/flash-texter-lora"
+          }
+        },
+        {
+          "attempted_at": "2026-11-30T00:53:23+00:00",
+          "attempts": 1,
+          "hf_id": "florianvoss/Gemma-4-E2B-it-TextOnly-MTP-4k-LLiMa",
+          "http_status": 200,
+          "measured_at": "2026-11-30T00:53:26+00:00",
+          "reason": "identity_mismatch",
+          "response_id": "simaai/Gemma-4-E2B-it-TextOnly-GPTQ-MTP-a16w4",
+          "response_ids": {
+            "id": "simaai/Gemma-4-E2B-it-TextOnly-GPTQ-MTP-a16w4",
+            "modelId": "simaai/Gemma-4-E2B-it-TextOnly-GPTQ-MTP-a16w4"
+          }
+        },
+        {
+          "attempted_at": "2026-11-30T00:53:26+00:00",
+          "attempts": 1,
+          "hf_id": "florianvoss/Qwen3-8B-DFlash-N16-LLiMa-3.0.0",
+          "http_status": 200,
+          "measured_at": "2026-11-30T00:53:29+00:00",
+          "reason": "identity_mismatch",
+          "response_id": "simaai/Qwen3-8B-GPTQ-DFlash-a16w4",
+          "response_ids": {
+            "id": "simaai/Qwen3-8B-GPTQ-DFlash-a16w4",
+            "modelId": "simaai/Qwen3-8B-GPTQ-DFlash-a16w4"
+          }
+        },
+        {
+          "attempted_at": "2026-11-30T00:55:23+00:00",
+          "attempts": 1,
+          "hf_id": "fyb1214/Huihui-Qwen3.8-27B-Abliterated-Ternary-Bonsai-NInfer",
+          "http_status": 200,
+          "measured_at": "2026-11-30T00:55:26+00:00",
+          "reason": "identity_mismatch",
+          "response_id": "fyb1214/Huihui-Qwen3.8-27B-Abliterated-Ternary-Bonsai-2-NInfer",
+          "response_ids": {
+            "id": "fyb1214/Huihui-Qwen3.8-27B-Abliterated-Ternary-Bonsai-2-NInfer",
+            "modelId": "fyb1214/Huihui-Qwen3.8-27B-Abliterated-Ternary-Bonsai-2-NInfer"
+          }
+        },
+        {
+          "attempted_at": "2026-11-30T00:57:20+00:00",
+          "attempts": 1,
+          "hf_id": "gyawalisanish0/SymboLM-1.5B-v1.0-DSR1-Qwen2.5",
+          "http_status": 401,
+          "measured_at": "2026-11-30T00:57:23+00:00",
+          "reason": "http_error"
+        },
+        {
+          "attempted_at": "2026-11-30T00:57:44+00:00",
+          "attempts": 1,
+          "hf_id": "hmellor/tiny-random-Gemma2ForCausalLM",
+          "http_status": 200,
+          "measured_at": "2026-11-30T00:57:47+00:00",
+          "reason": "identity_mismatch",
+          "response_id": "vllm/tiny-random-Gemma2ForCausalLM",
+          "response_ids": {
+            "id": "vllm/tiny-random-Gemma2ForCausalLM",
+            "modelId": "vllm/tiny-random-Gemma2ForCausalLM"
+          }
+        },
+        {
+          "attempted_at": "2026-11-30T00:57:47+00:00",
+          "attempts": 1,
+          "hf_id": "hmellor/tiny-random-LlamaForCausalLM",
+          "http_status": 200,
+          "measured_at": "2026-11-30T00:57:50+00:00",
+          "reason": "identity_mismatch",
+          "response_id": "vllm/tiny-random-LlamaForCausalLM",
+          "response_ids": {
+            "id": "vllm/tiny-random-LlamaForCausalLM",
+            "modelId": "vllm/tiny-random-LlamaForCausalLM"
+          }
+        },
+        {
+          "attempted_at": "2026-11-30T00:59:32+00:00",
+          "attempts": 1,
+          "hf_id": "jdominick05/Qwen3.8-27B-24GB-128k-GGUF",
+          "http_status": 200,
+          "measured_at": "2026-11-30T00:59:35+00:00",
+          "reason": "identity_mismatch",
+          "response_id": "jdominick05/Qwen3.8-27B-24GB-262k-GGUF",
+          "response_ids": {
+            "id": "jdominick05/Qwen3.8-27B-24GB-262k-GGUF",
+            "modelId": "jdominick05/Qwen3.8-27B-24GB-262k-GGUF"
+          }
+        },
+        {
+          "attempted_at": "2026-11-30T01:00:38+00:00",
+          "attempts": 1,
+          "hf_id": "kataguru/Kataguru-MVP-27B-NVFP4",
+          "http_status": 401,
+          "measured_at": "2026-11-30T01:00:41+00:00",
+          "reason": "http_error"
+        },
+        {
+          "attempted_at": "2026-11-30T01:00:41+00:00",
+          "attempts": 1,
+          "hf_id": "kdkyum/family_latent_two_hop",
+          "http_status": 401,
+          "measured_at": "2026-11-30T01:00:44+00:00",
+          "reason": "http_error"
+        },
+        {
+          "attempted_at": "2026-11-30T01:00:44+00:00",
+          "attempts": 1,
+          "hf_id": "keepstar/Kali-Lite-8B",
+          "http_status": 200,
+          "measured_at": "2026-11-30T01:00:47+00:00",
+          "reason": "identity_mismatch",
+          "response_id": "Kalicorp/Kali-Lite-8B",
+          "response_ids": {
+            "id": "Kalicorp/Kali-Lite-8B",
+            "modelId": "Kalicorp/Kali-Lite-8B"
+          }
+        },
+        {
+          "attempted_at": "2026-11-30T01:01:02+00:00",
+          "attempts": 1,
+          "hf_id": "kinit/qwen35-9b-hyperproof-dapo-two-stage-native-8k-gradient-reasoning-faster-same-normalization",
+          "http_status": 401,
+          "measured_at": "2026-11-30T01:01:05+00:00",
+          "reason": "http_error"
+        },
+        {
+          "attempted_at": "2026-11-30T01:02:17+00:00",
+          "attempts": 1,
+          "hf_id": "lingc8/D3D-1.7B-to-32B",
+          "http_status": 200,
+          "measured_at": "2026-11-30T01:02:20+00:00",
+          "reason": "identity_mismatch",
+          "response_id": "fudan-generative-ai/D3D-1.7B-32B",
+          "response_ids": {
+            "id": "fudan-generative-ai/D3D-1.7B-32B",
+            "modelId": "fudan-generative-ai/D3D-1.7B-32B"
+          }
+        },
+        {
+          "attempted_at": "2026-11-30T01:02:20+00:00",
+          "attempts": 1,
+          "hf_id": "lingc8/D3D-1.7B-to-8B",
+          "http_status": 200,
+          "measured_at": "2026-11-30T01:02:23+00:00",
+          "reason": "identity_mismatch",
+          "response_id": "fudan-generative-ai/D3D-1.7B-8B",
+          "response_ids": {
+            "id": "fudan-generative-ai/D3D-1.7B-8B",
+            "modelId": "fudan-generative-ai/D3D-1.7B-8B"
+          }
+        },
+        {
+          "attempted_at": "2026-11-30T01:02:23+00:00",
+          "attempts": 1,
+          "hf_id": "lingc8/D3D-24D-p1.7B-to-32B",
+          "http_status": 200,
+          "measured_at": "2026-11-30T01:02:26+00:00",
+          "reason": "identity_mismatch",
+          "response_id": "fudan-generative-ai/D3D-24D-p1.7B-32B",
+          "response_ids": {
+            "id": "fudan-generative-ai/D3D-24D-p1.7B-32B",
+            "modelId": "fudan-generative-ai/D3D-24D-p1.7B-32B"
+          }
+        },
+        {
+          "attempted_at": "2026-11-30T01:02:26+00:00",
+          "attempts": 1,
+          "hf_id": "lingc8/D3D-31D-p8B-to-8B",
+          "http_status": 200,
+          "measured_at": "2026-11-30T01:02:29+00:00",
+          "reason": "identity_mismatch",
+          "response_id": "fudan-generative-ai/D3D-31D-p8B-8B",
+          "response_ids": {
+            "id": "fudan-generative-ai/D3D-31D-p8B-8B",
+            "modelId": "fudan-generative-ai/D3D-31D-p8B-8B"
+          }
+        },
+        {
+          "attempted_at": "2026-11-30T01:02:29+00:00",
+          "attempts": 1,
+          "hf_id": "lingc8/D3D-8B-to-32B",
+          "http_status": 200,
+          "measured_at": "2026-11-30T01:02:32+00:00",
+          "reason": "identity_mismatch",
+          "response_id": "fudan-generative-ai/D3D-8B-32B",
+          "response_ids": {
+            "id": "fudan-generative-ai/D3D-8B-32B",
+            "modelId": "fudan-generative-ai/D3D-8B-32B"
+          }
+        },
+        {
+          "attempted_at": "2026-11-30T01:02:32+00:00",
+          "attempts": 1,
+          "hf_id": "lingc8/D3D-8B-to-8B",
+          "http_status": 200,
+          "measured_at": "2026-11-30T01:02:35+00:00",
+          "reason": "identity_mismatch",
+          "response_id": "fudan-generative-ai/D3D-8B-8B",
+          "response_ids": {
+            "id": "fudan-generative-ai/D3D-8B-8B",
+            "modelId": "fudan-generative-ai/D3D-8B-8B"
+          }
+        },
+        {
+          "attempted_at": "2026-11-30T01:03:14+00:00",
+          "attempts": 1,
+          "hf_id": "logitsml/drowse-web-pythia-70m-base-candidate",
+          "http_status": 200,
+          "measured_at": "2026-11-30T01:03:17+00:00",
+          "reason": "identity_mismatch",
+          "response_id": "stdlogits/drowse-web-pythia-70m-base-candidate",
+          "response_ids": {
+            "id": "stdlogits/drowse-web-pythia-70m-base-candidate",
+            "modelId": "stdlogits/drowse-web-pythia-70m-base-candidate"
+          }
+        },
+        {
+          "attempted_at": "2026-11-30T01:04:14+00:00",
+          "attempts": 1,
+          "hf_id": "mikeljl/lfv2_base_new",
+          "http_status": 401,
+          "measured_at": "2026-11-30T01:04:17+00:00",
+          "reason": "http_error"
+        },
+        {
+          "attempted_at": "2026-11-30T01:04:23+00:00",
+          "attempts": 1,
+          "hf_id": "mlemmlem4869/medical-title-qwen3-4b-chat-v1",
+          "http_status": 200,
+          "measured_at": "2026-11-30T01:04:26+00:00",
+          "reason": "identity_mismatch",
+          "response_id": "hoagngn/medical-title-qwen3-4b-chat-v1",
+          "response_ids": {
+            "id": "hoagngn/medical-title-qwen3-4b-chat-v1",
+            "modelId": "hoagngn/medical-title-qwen3-4b-chat-v1"
+          }
+        },
+        {
+          "attempted_at": "2026-11-30T01:04:47+00:00",
+          "attempts": 1,
+          "hf_id": "mphd1/pythia6.9b-dolly",
+          "http_status": 401,
+          "measured_at": "2026-11-30T01:04:50+00:00",
+          "reason": "http_error"
+        },
+        {
+          "attempted_at": "2026-11-30T01:04:50+00:00",
+          "attempts": 1,
+          "hf_id": "mr-ltg/gpt-oss-20b-mlx-4Bit",
+          "http_status": 401,
+          "measured_at": "2026-11-30T01:04:53+00:00",
+          "reason": "http_error"
+        },
+        {
+          "attempted_at": "2026-11-30T01:07:20+00:00",
+          "attempts": 1,
+          "hf_id": "payam1394/oioxo-coder-35b-a3b",
+          "http_status": 401,
+          "measured_at": "2026-11-30T01:07:23+00:00",
+          "reason": "http_error"
+        },
+        {
+          "attempted_at": "2026-11-30T01:08:47+00:00",
+          "attempts": 1,
+          "hf_id": "rawmodels/Qwen3.8-27B-antislop-rft1-GGUF",
+          "http_status": 401,
+          "measured_at": "2026-11-30T01:08:50+00:00",
+          "reason": "http_error"
+        },
+        {
+          "attempted_at": "2026-11-30T01:08:50+00:00",
+          "attempts": 1,
+          "hf_id": "rawmodels/Qwen3.8-27B-antislop-semdiv-grpo-NVFP4",
+          "http_status": 401,
+          "measured_at": "2026-11-30T01:08:53+00:00",
+          "reason": "http_error"
+        },
+        {
+          "attempted_at": "2026-11-30T01:08:59+00:00",
+          "attempts": 1,
+          "hf_id": "regnant-io/kw5-v2-149m-base",
+          "http_status": 200,
+          "measured_at": "2026-11-30T01:09:02+00:00",
+          "reason": "identity_mismatch",
+          "response_id": "regnant-io/kw5-149M",
+          "response_ids": {
+            "id": "regnant-io/kw5-149M",
+            "modelId": "regnant-io/kw5-149M"
+          }
+        },
+        {
+          "attempted_at": "2026-11-30T01:10:05+00:00",
+          "attempts": 1,
+          "hf_id": "shiva123782/Kaveri-Instruct-v1-lora",
+          "http_status": 401,
+          "measured_at": "2026-11-30T01:10:08+00:00",
+          "reason": "http_error"
+        },
+        {
+          "attempted_at": "2026-11-30T01:10:32+00:00",
+          "attempts": 1,
+          "hf_id": "sin333/adapter-n11",
+          "http_status": 401,
+          "measured_at": "2026-11-30T01:10:35+00:00",
+          "reason": "http_error"
+        },
+        {
+          "attempted_at": "2026-11-30T01:11:26+00:00",
+          "attempts": 1,
+          "hf_id": "sstoica12/acquisition_llama8bins_medmcqa_proximity",
+          "http_status": 401,
+          "measured_at": "2026-11-30T01:11:29+00:00",
+          "reason": "http_error"
+        },
+        {
+          "attempted_at": "2026-11-30T01:11:35+00:00",
+          "attempts": 1,
+          "hf_id": "sulaimank/vibevoice-lora-enspa-miami",
+          "http_status": 401,
+          "measured_at": "2026-11-30T01:11:38+00:00",
+          "reason": "http_error"
+        },
+        {
+          "attempted_at": "2026-11-30T01:11:38+00:00",
+          "attempts": 1,
+          "hf_id": "summerMC/Cyber-9B-Qwen-AllGDN-Engram",
+          "http_status": 200,
+          "measured_at": "2026-11-30T01:11:41+00:00",
+          "reason": "identity_mismatch",
+          "response_id": "summerAIO/Cyber-9B-Qwen-AllGDN-Engram",
+          "response_ids": {
+            "id": "summerAIO/Cyber-9B-Qwen-AllGDN-Engram",
+            "modelId": "summerAIO/Cyber-9B-Qwen-AllGDN-Engram"
+          }
+        },
+        {
+          "attempted_at": "2026-11-30T01:11:41+00:00",
+          "attempts": 1,
+          "hf_id": "suzu89/Xing4.0-29B-A4B-6bit-MLX",
+          "http_status": 200,
+          "measured_at": "2026-11-30T01:11:44+00:00",
+          "reason": "identity_mismatch",
+          "response_id": "TokenAI-zer/Xing4.0-29B-A4B-6bit-MLX",
+          "response_ids": {
+            "id": "TokenAI-zer/Xing4.0-29B-A4B-6bit-MLX",
+            "modelId": "TokenAI-zer/Xing4.0-29B-A4B-6bit-MLX"
+          }
+        },
+        {
+          "attempted_at": "2026-11-30T01:12:32+00:00",
+          "attempts": 1,
+          "hf_id": "thinletter/ThinCtx-Qwen3.5-0.8B",
+          "http_status": 200,
+          "measured_at": "2026-11-30T01:12:35+00:00",
+          "reason": "identity_mismatch",
+          "response_id": "moravianai/ThinCtx-Qwen3.5-0.8B",
+          "response_ids": {
+            "id": "moravianai/ThinCtx-Qwen3.5-0.8B",
+            "modelId": "moravianai/ThinCtx-Qwen3.5-0.8B"
+          }
+        },
+        {
+          "attempted_at": "2026-11-30T01:12:35+00:00",
+          "attempts": 1,
+          "hf_id": "thinletter/ThinCtx-Qwen3.5-2B",
+          "http_status": 200,
+          "measured_at": "2026-11-30T01:12:38+00:00",
+          "reason": "identity_mismatch",
+          "response_id": "moravianai/ThinCtx-Qwen3.5-2B",
+          "response_ids": {
+            "id": "moravianai/ThinCtx-Qwen3.5-2B",
+            "modelId": "moravianai/ThinCtx-Qwen3.5-2B"
+          }
+        },
+        {
+          "attempted_at": "2026-11-30T01:13:02+00:00",
+          "attempts": 1,
+          "hf_id": "trymirai/Qwen3.8-27B-XS-experimental",
+          "http_status": 200,
+          "measured_at": "2026-11-30T01:13:05+00:00",
+          "reason": "identity_mismatch",
+          "response_id": "trymirai/Qwen3.8-27B-XS",
+          "response_ids": {
+            "id": "trymirai/Qwen3.8-27B-XS",
+            "modelId": "trymirai/Qwen3.8-27B-XS"
+          }
+        },
+        {
+          "attempted_at": "2026-11-30T01:13:08+00:00",
+          "attempts": 1,
+          "hf_id": "tsinghua-sigs-robot-lab/VeriLoop-E2-Q8_0-GGUF",
+          "http_status": 401,
+          "measured_at": "2026-11-30T01:13:11+00:00",
+          "reason": "http_error"
+        },
+        {
+          "attempted_at": "2026-11-30T01:13:32+00:00",
+          "attempts": 1,
+          "hf_id": "umixer/Qwen3.8-Flash-Next-oQ4e-mix6-mtp-v2",
+          "http_status": 401,
+          "measured_at": "2026-11-30T01:13:35+00:00",
+          "reason": "http_error"
+        },
+        {
+          "attempted_at": "2026-11-30T01:13:35+00:00",
+          "attempts": 1,
+          "hf_id": "umixer/Qwen3.8-Flash-Next-oQ4e-mix8-mtp",
+          "http_status": 401,
+          "measured_at": "2026-11-30T01:13:38+00:00",
+          "reason": "http_error"
+        },
+        {
+          "attempted_at": "2026-11-30T01:13:44+00:00",
+          "attempts": 1,
+          "hf_id": "uzakotim/lfm2.5-350m-coreml",
+          "http_status": 401,
+          "measured_at": "2026-11-30T01:13:47+00:00",
+          "reason": "http_error"
+        },
+        {
+          "attempted_at": "2026-11-30T01:13:56+00:00",
+          "attempts": 1,
+          "hf_id": "voice-box/pirate",
+          "http_status": 401,
+          "measured_at": "2026-11-30T01:13:59+00:00",
+          "reason": "http_error"
+        },
+        {
+          "attempted_at": "2026-11-30T01:13:59+00:00",
+          "attempts": 1,
+          "hf_id": "voyageai/voyage-4-nano",
+          "http_status": 200,
+          "measured_at": "2026-11-30T01:14:02+00:00",
+          "reason": "identity_mismatch",
+          "response_id": "MongoDB/voyage-4-nano",
+          "response_ids": {
+            "id": "MongoDB/voyage-4-nano",
+            "modelId": "MongoDB/voyage-4-nano"
+          }
+        },
+        {
+          "attempted_at": "2026-11-30T01:16:32+00:00",
+          "attempts": 1,
+          "hf_id": "yinheyibei/PTCS-RL",
+          "http_status": 401,
+          "measured_at": "2026-11-30T01:16:35+00:00",
+          "reason": "http_error"
+        }
+      ],
+      "file": "hf_cohort.jsonl.gz",
+      "requested": 1500,
+      "retryable": [],
+      "sha256_raw": "febfbb5bda3f823882cf78e82f04cd67c4dba806120e209f38f4e52bebde065e",
+      "status": "ok",
+      "stored": 1378
+    },
+    "hf_inference_providers": {
+      "api": "https://huggingface.co/api/models",
+      "bytes_raw": 821510,
+      "bytes_stored": 189950,
+      "file": "hf_inference_providers.jsonl.gz",
+      "mappings": 0,
+      "max_pages": 20,
+      "max_rows": 20000,
+      "pages": 7,
+      "request_url": "https://huggingface.co/api/models?inference_provider=all&pipeline_tag=text-generation&limit=1000&expand=inferenceProviderMapping",
+      "rows": 6348,
+      "schema_version": 1,
+      "scope": "currently listed text-generation models with >=1 inference provider",
+      "sha256_raw": "98ac35f0800babf74926070c7591ccc56e800d621a4482dbc6e800ce299ed6c2",
+      "status": "ok"
+    },
+    "hf_models": {
+      "api": "https://huggingface.co/api/models/",
+      "bytes_raw": 2725093,
+      "bytes_stored": 359968,
+      "completed_at": "2026-11-30T00:26:26+00:00",
+      "failures": [
+        {
+          "attempted_at": "2026-11-30T00:26:06+00:00",
+          "error": null,
+          "hf_id": "inclusionAI/Ling-3.2-flash",
+          "http_status": 401
+        },
+        {
+          "attempted_at": "2026-11-30T00:26:07+00:00",
+          "error": null,
+          "hf_id": "inference-net/schematron-v2-granite-4.0-h-micro",
+          "http_status": 401
+        },
+        {
+          "attempted_at": "2026-11-30T00:26:07+00:00",
+          "error": null,
+          "hf_id": "inference-net/schematron-v2-llama-3.2-3b",
+          "http_status": 401
+        }
+      ],
+      "file": "hf_models.jsonl.gz",
+      "permanent_failures": 3,
+      "requested": 162,
+      "sha256_raw": "2ee41239bb2f9c0bd9dd28811b795641744c56ab2dce97a51df8ceaa79b80bf7",
+      "source_file": "openrouter_models.json.gz",
+      "status": "ok",
+      "stored": 159
+    },
+    "hf_new_models": {
+      "api": "https://huggingface.co/api/models",
+      "bytes_raw": 1088166,
+      "bytes_stored": 152090,
+      "completed_at": "2026-11-30T00:26:29+00:00",
+      "file": "hf_new_models.jsonl.gz",
+      "filter": "text-generation",
+      "pages": 2,
+      "reached_target": true,
+      "rows": 2000,
+      "sha256_raw": "7c010e332528e66a36b8de8bd4c3d5d08d5114913e16294328293efd5a5ea56a",
+      "sort": "createdAt",
+      "status": "ok",
+      "target_rows": 2000
+    },
+    "hf_top_models": {
+      "api": "https://huggingface.co/api/models",
+      "bytes_raw": 2776395,
+      "bytes_stored": 501118,
+      "completed_at": "2026-11-30T00:26:28+00:00",
+      "file": "hf_top_models.jsonl.gz",
+      "filter": "text-generation",
+      "pages": 5,
+      "reached_target": true,
+      "rows": 5000,
+      "sha256_raw": "7ee037f69f129779669abfcd35cce47c47ab5ac5fb6bb569878c20f5f4948087",
+      "sort": "downloads",
+      "status": "ok",
+      "target_rows": 5000
+    },
+    "openrouter_models": {
+      "attempts": 1,
+      "bytes_raw": 924230,
+      "bytes_stored": 85243,
+      "fetched_at": "2026-11-30T00:25:46+00:00",
+      "file": "openrouter_models.json.gz",
+      "http_status": 200,
+      "sha256_raw": "44a0a2066ca7b540c28354f096aeefe35c7d10ad5780b6a10748b2fe693a46aa",
+      "status": "ok",
+      "url": "https://openrouter.ai/api/v1/models"
+    },
+    "openrouter_rankings": {
+      "attempts": 1,
+      "bytes_raw": 814647,
+      "bytes_stored": 102659,
+      "fetched_at": "2026-11-30T00:25:46+00:00",
+      "file": "openrouter_rankings.html.gz",
+      "http_status": 200,
+      "sha256_raw": "41e00136b786f1c9449179c3cfa703e9b9b0f045e30f8e2df088d47a34b40da2",
+      "status": "ok",
+      "url": "https://openrouter.ai/rankings"
+    }
+  },
+  "runs": [
+    {
+      "finished_at": "2026-11-30T01:16:59+00:00",
+      "http_calls": 1181,
+      "started_at": "2026-11-30T00:25:46+00:00"
+    }
+  ],
+  "schema_version": 1,
+  "snapshot_date": "2026-11-30",
+  "status": "complete"
+}
