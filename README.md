@@ -45,42 +45,45 @@ gitignored and rebuilt from it by full replay (`python -m silver && python -m go
 
 ## Findings
 
-Gold rebuilt on **2026-11-13** from 78 daily snapshots (2026-08-28..2026-11-13).
+Gold rebuilt on **2026-12-01** from 96 daily snapshots (2026-08-28..2026-12-01).
 The cohort is every text-generation repository the collector first saw in the
-2,000-newest list at 0-4 days old: **42,702 repositories**, first seen
-2026-08-30..2026-11-13. A repository counts at horizon N only once it has been
+2,000-newest list at 0-4 days old: **52,908 repositories**, first seen
+2026-08-30..2026-12-01. A repository counts at horizon N only once it has been
 followed for N days. Numbers come from `data/gold/` and
 [`docs/img/charts.json`](docs/img/charts.json); exact definitions are in the
 [Gold metric contract](docs/gold_metric_contract.md).
 
-1. **2.8% break into the top-5000 within 14 days** - 980 of 34,875 repositories
-   with 14 days of follow-up. The rest never appear in the 5,000 most
-   downloaded during that window.
-2. **It happens early or not at all.** In the oldest cohort that has 60 days of
-   follow-up (8,945 repositories), 3.8% are in by day 14 and 4.9% by day 60:
-   77% of everything that gets there in two months gets there in two weeks.
+1. **2.8% break into the top-5000 within 14 days** - 1,226 of 44,535
+   repositories with 14 days of follow-up. The rest never appear in the 5,000
+   most downloaded during that window.
+2. **Most of it happens early, not all of it.** Among the 19,103 repositories
+   with 60 days of follow-up, 2.9% are in by day 14 and 4.1% by day 60: 70% of
+   everything that gets there in two months gets there in two weeks. Late entry
+   does not stop at day 60. W35, the first weekly cohort with 90 days
+   (1,815 repositories), goes from 3.8% at day 14 to 5.0% at day 60 and 5.4% at
+   day 90.
 3. **The rate is not stable week to week.** Fully followed weekly cohorts range
    from **1.3% (W40) to 4.1% (W36)** at 14 days. A single headline rate hides
    that; any model of it has to allow for it.
-4. **Early likes separate, an arXiv citation does not.** Among the 34,875: a
+4. **Early likes separate, an arXiv citation does not.** Among the 44,535: a
    repository with any like when first seen reaches the top-5000 in 14 days
-   **12.7%** of the time (502 of 3,955), one with none **1.5%** (478 of 30,920).
-   One that cites an arXiv paper does *worse*: **1.1%** (93 of 8,741) against
-   3.4%. Associations in a selected sample, not causes - but "has a paper" is
+   **12.2%** of the time (600 of 4,929), one with none **1.6%** (626 of 39,606).
+   One that cites an arXiv paper does *worse*: **1.0%** (105 of 10,198) against
+   3.3%. Associations in a selected sample, not causes - but "has a paper" is
    no shortcut to uptake.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/img/top5000_entry_curve-dark.png">
-  <img alt="Step curve: share of one 8,945-repository cohort in the HF top-5000 by day since first seen, rising to 3.8% at day 14 and flattening to 4.9% at day 60" src="docs/img/top5000_entry_curve.png">
+  <img alt="Step curve: share of one 19,103-repository cohort in the HF top-5000 by day since first seen, rising to 2.9% at day 14 and flattening to 4.1% at day 60" src="docs/img/top5000_entry_curve.png">
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/img/top5000_entry_by_week-dark.png">
-  <img alt="Bar chart: 14-day top-5000 entry rate per first-seen ISO week, W35 to W43 2026, between 1.3% and 4.1%, pooled 2.7%" src="docs/img/top5000_entry_by_week.png">
+  <img alt="Bar chart: 14-day top-5000 entry rate per first-seen ISO week, W35 to W46 2026, between 1.3% and 4.1%, pooled 2.8%" src="docs/img/top5000_entry_by_week.png">
 </picture>
 
-**Joining to a hosted API is the hard part.** On the 2026-11-13 snapshot,
-**192 of 475 OpenRouter models (40%)** declare a non-empty `hugging_face_id`
+**Joining to a hosted API is the hard part.** On the 2026-12-01 snapshot,
+**179 of 472 OpenRouter models (38%)** declare a non-empty `hugging_face_id`
 (180 of 398, 45%, on 2026-08-29). The field is present on every model and
 empty on the rest, so testing for presence instead of a value would claim 100%.
 Only those 40% join by key; the others would need fuzzy matching, which is kept
@@ -149,7 +152,7 @@ Every Bronze leg, the reasons for the list sizes (why top 5,000 and newest
   [`known_gaps.txt`](known_gaps.txt) (a missing day) or
   [`known_incomplete.txt`](known_incomplete.txt) (a day with one unfinished
   leg), so the alert returns to green and still catches the next real gap.
-  Current state (2026-11-13): 78 days, no missing day, one acknowledged leg -
+  Current state (2026-12-01): 96 days, no missing day, one acknowledged leg -
   arXiv on 2026-11-08, re-harvested from the backfill.
 - **Every cross-source join publishes its coverage** - see the OpenRouter ↔ HF
   figure above and `data/silver/dq_report.json`.
@@ -168,13 +171,13 @@ Storage decision and its revisit date: [ADR 0001](docs/adr/0001-snapshots-live-i
   of Hugging Face.
 - **Repositories, not models.** Quantisations and re-uploads of the same weights
   are separate repositories; adoption of one base model is spread across them.
-- **OpenRouter is sparse here.** 6 of the 42,702 cohort repositories have
-  appeared on OpenRouter so far (2026-11-13), too few for a diffusion rate.
+- **OpenRouter is sparse here.** 7 of the 52,908 cohort repositories have
+  appeared on OpenRouter so far (2026-12-01), too few for a diffusion rate.
 - **arXiv tags are citations, not identity.** An `arxiv:` tag means the model
   card references a paper, not that the paper describes this model.
 - **Observation order differs across platforms.** Gold logic version 2 preserves
   signed `days_to_openrouter` and reports observation order separately. A route
   already observed before HF has no measured HF-to-route transition duration.
   This explains the former negative-lag DQ error for `nex-agi/Nex-N2.6`.
-- **Follow-up is short.** The oldest cohort has about 75 days; 90-day horizons
-  are not yet eligible.
+- **Follow-up is short.** The oldest cohort has about 93 days; the 90-day
+  horizon covers only W35 and part of W36 (2,867 repositories).
