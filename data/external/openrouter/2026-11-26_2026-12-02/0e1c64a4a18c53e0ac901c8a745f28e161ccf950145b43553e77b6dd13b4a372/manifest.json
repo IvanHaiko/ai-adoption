@@ -1,0 +1,13 @@
+{
+  "source": "openrouter",
+  "start_date": "2026-11-26",
+  "end_date": "2026-12-02",
+  "modality": "text",
+  "period": "day",
+  "url": "https://openrouter.ai/api/v1/datasets/rankings-daily?start_date=2026-11-26&end_date=2026-12-02&period=day&modality=text",
+  "http_status": 200,
+  "sha256": "0e1c64a4a18c53e0ac901c8a745f28e161ccf950145b43553e77b6dd13b4a372",
+  "fetched_at": "2026-12-03T15:04:45.094517+00:00",
+  "license": "CC-BY-4.0",
+  "scope": "published top models plus Other"
+}
