@@ -1,0 +1,13 @@
+{
+  "source": "vercel",
+  "start_date": "2026-12-07",
+  "end_date": "2026-12-13",
+  "modality": "text",
+  "period": "day",
+  "url": "https://vercel.com/api/ai/leaderboard-export?dataset=models&modality=text&from=2026-12-07&to=2026-12-13",
+  "http_status": 200,
+  "sha256": "c8e058295d6a41bcd5e98867a9929c220525b27f29c90f93f22a2522f1e00e7d",
+  "fetched_at": "2026-12-14T04:38:12.315120+00:00",
+  "license": "CC-BY-4.0",
+  "scope": "published top models plus Other"
+}
