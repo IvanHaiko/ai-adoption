@@ -45,45 +45,62 @@ gitignored and rebuilt from it by full replay (`python -m silver && python -m go
 
 ## Findings
 
-Gold rebuilt on **2026-12-01** from 96 daily snapshots (2026-08-28..2026-12-01).
+Gold rebuilt from 122 daily snapshots (2026-08-28..**2026-12-27**).
 The cohort is every text-generation repository the collector first saw in the
-2,000-newest list at 0-4 days old: **52,908 repositories**, first seen
-2026-08-30..2026-12-01. A repository counts at horizon N only once it has been
-followed for N days. Numbers come from `data/gold/` and
-[`docs/img/charts.json`](docs/img/charts.json); exact definitions are in the
+2,000-newest list at 0-4 days old: **73,071 repositories**, first seen
+2026-08-30..2026-12-27. A repository counts at horizon N only once it has been
+followed for N days. GGUF repositories, the format used to run models locally,
+are recognised by "gguf" in the repository name. Numbers come from `data/gold/`
+and [`docs/img/charts.json`](docs/img/charts.json); exact definitions are in the
 [Gold metric contract](docs/gold_metric_contract.md).
 
-1. **2.8% break into the top-5000 within 14 days** - 1,226 of 44,535
-   repositories with 14 days of follow-up. The rest never appear in the 5,000
-   most downloaded during that window.
-2. **Most of it happens early, not all of it.** Among the 19,103 repositories
-   with 60 days of follow-up, 2.9% are in by day 14 and 4.1% by day 60: 70% of
-   everything that gets there in two months gets there in two weeks. Late entry
-   does not stop at day 60. W35, the first weekly cohort with 90 days
-   (1,815 repositories), goes from 3.8% at day 14 to 5.0% at day 60 and 5.4% at
-   day 90.
+1. **3.1% break into the top-5000 within 14 days, and the format decides most
+   of it.** 1,921 of 61,135 repositories with 14 days of follow-up get in:
+   **16.4% of GGUF** repositories (1,165 of 7,094) against **1.4% of the rest**
+   (756 of 54,041).
+2. **Most of it happens early, not all of it.** Among the 33,803 repositories
+   with 60 days of follow-up, 2.8% are in by day 14 and 4.0% by day 60: 69% of
+   everything that gets there in two months gets there in two weeks. The 16,692
+   repositories followed for 90 days go from 4.3% at day 60 to 4.5% at day 90.
 3. **The rate is not stable week to week.** Fully followed weekly cohorts range
-   from **1.3% (W40) to 4.1% (W36)** at 14 days. A single headline rate hides
-   that; any model of it has to allow for it.
-4. **Early likes separate, an arXiv citation does not.** Among the 44,535: a
-   repository with any like when first seen reaches the top-5000 in 14 days
-   **12.2%** of the time (600 of 4,929), one with none **1.6%** (626 of 39,606).
-   One that cites an arXiv paper does *worse*: **1.0%** (105 of 10,198) against
-   3.3%. Associations in a selected sample, not causes - but "has a paper" is
-   no shortcut to uptake.
+   from **1.3% (W40) to 6.1% (W49)** at 14 days. GGUF repositories drive the
+   swings, from 5.9% to 29.5%; the rest stay between 0.8% and 2.2%.
+4. **Early likes separate in both groups, an arXiv citation does not help.** A
+   repository with any like when first seen gets in within 14 days **12.8%** of
+   the time (886 of 6,914), one with none **1.9%** (1,035 of 54,221). Citing an
+   arXiv paper goes with a *lower* rate overall, **1.3%** (164 of 12,749)
+   against 3.6%, mostly because few GGUF repositories cite one. Outside GGUF it
+   is still 0.6% against 1.6%. Associations in a selected sample, not causes.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/img/top5000_entry_curve-dark.png">
-  <img alt="Step curve: share of one 19,103-repository cohort in the HF top-5000 by day since first seen, rising to 2.9% at day 14 and flattening to 4.1% at day 60" src="docs/img/top5000_entry_curve.png">
+  <img alt="Two step curves for one cohort by day since first seen: 3,378 GGUF repositories reach 15.9% in the HF top-5000 at day 14 and 21.4% at day 60; 30,425 other repositories reach 1.3% and 2.1%" src="docs/img/top5000_entry_curve.png">
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/img/top5000_entry_by_week-dark.png">
-  <img alt="Bar chart: 14-day top-5000 entry rate per first-seen ISO week, W35 to W46 2026, between 1.3% and 4.1%, pooled 2.8%" src="docs/img/top5000_entry_by_week.png">
+  <img alt="Line chart: 14-day top-5000 entry rate per first-seen ISO week, W35 to W49 2026. GGUF repositories move between 5.9% and 29.5%, all others between 0.8% and 2.2%" src="docs/img/top5000_entry_by_week.png">
 </picture>
 
-**Joining to a hosted API is the hard part.** On the 2026-12-01 snapshot,
-**179 of 472 OpenRouter models (38%)** declare a non-empty `hugging_face_id`
+**The yardstick itself moved.** The number of downloads needed to be in the
+top-5000 rose 2.5 times in four months, so entry rates from different months do
+not measure the same bar:
+
+| HF top-5000 | 2026-08-29 | 2026-11-27 | 2026-12-27 |
+|---|---:|---:|---:|
+| 30-day downloads of the last repository | 1,822 | 2,436 | 4,545 |
+| GGUF repositories | 1,571 | 1,882 | 2,606 |
+| GGUF downloads, 30 days | 71M | 94M | 161M |
+| Downloads of the rest, 30 days | 466M | 340M | 287M |
+
+The fall outside GGUF is probably not lost demand. [Interconnects](https://interconnects.ai/p/can-you-trust-hugging-face-downloads)
+attributes lower counts to a caching fix, in vLLM from 2026-08-10 and in
+Transformers from 2026-09-30, after which loading an already cached model no
+longer counts as a download. The [Hugging Face documentation](https://huggingface.co/docs/hub/en/models-download-stats)
+does not mention the change. The December rise in GGUF downloads is unexplained.
+
+**Joining to a hosted API is the hard part.** On the 2026-12-27 snapshot,
+**199 of 495 OpenRouter models (40%)** declare a non-empty `hugging_face_id`
 (180 of 398, 45%, on 2026-08-29). The field is present on every model and
 empty on the rest, so testing for presence instead of a value would claim 100%.
 Only those 40% join by key; the others would need fuzzy matching, which is kept
@@ -100,7 +117,7 @@ python -m collector.audit        # Bronze integrity, gaps and coverage
 python -m collector.arxiv_ids    # cached exact-ID arXiv lookups; safe to rerun
 python -m silver                 # full replay: Bronze -> Silver Parquet + DQ report
 python -m gold                   # deterministic lifecycle and cohort rebuild
-python -m scripts.make_charts    # README charts and charts.json from Gold
+python -m scripts.make_charts    # README charts and charts.json from Silver and Gold
 python -m analytics              # coverage, identity mismatches and hosting marts
 python -m gateway build          # normalize previously archived gateway exports
 python -m gateway.pipeline --offline # core report from existing archives
@@ -152,8 +169,8 @@ Every Bronze leg, the reasons for the list sizes (why top 5,000 and newest
   [`known_gaps.txt`](known_gaps.txt) (a missing day) or
   [`known_incomplete.txt`](known_incomplete.txt) (a day with one unfinished
   leg), so the alert returns to green and still catches the next real gap.
-  Current state (2026-12-01): 96 days, no missing day, one acknowledged leg -
-  arXiv on 2026-11-08, re-harvested from the backfill.
+  Current state (2026-12-27): 122 days, no missing day, two acknowledged legs -
+  arXiv on 2026-11-08 and 2026-12-18, both re-harvested into the backfill.
 - **Every cross-source join publishes its coverage** - see the OpenRouter ↔ HF
   figure above and `data/silver/dq_report.json`.
 - **Polite crawling.** Identifying User-Agent, a floor between requests,
@@ -165,19 +182,21 @@ Storage decision and its revisit date: [ADR 0001](docs/adr/0001-snapshots-live-i
 
 - **The top-5000 is a proxy, not production.** It measures Hugging Face
   downloads, a rolling 30-day count of download requests, automated ones
-  included. It says nothing about who serves the model in production.
+  included. It says nothing about who serves the model in production. What the
+  count includes probably changed during the series, so compare GGUF and other
+  repositories separately and treat trends across months with care.
 - **Selected samples.** Only text-generation repositories in the 2,000-newest
   and 5,000-top lists are seen. Rates are relative to that sample, not to all
   of Hugging Face.
 - **Repositories, not models.** Quantisations and re-uploads of the same weights
   are separate repositories; adoption of one base model is spread across them.
-- **OpenRouter is sparse here.** 7 of the 52,908 cohort repositories have
-  appeared on OpenRouter so far (2026-12-01), too few for a diffusion rate.
+- **OpenRouter is sparse here.** 8 of the 73,071 cohort repositories have
+  appeared on OpenRouter so far (2026-12-27), too few for a diffusion rate.
 - **arXiv tags are citations, not identity.** An `arxiv:` tag means the model
   card references a paper, not that the paper describes this model.
 - **Observation order differs across platforms.** Gold logic version 2 preserves
   signed `days_to_openrouter` and reports observation order separately. A route
   already observed before HF has no measured HF-to-route transition duration.
   This explains the former negative-lag DQ error for `nex-agi/Nex-N2.6`.
-- **Follow-up is short.** The oldest cohort has about 93 days; the 90-day
-  horizon covers only W35 and part of W36 (2,867 repositories).
+- **Follow-up is short.** The oldest cohort has 119 days; the 90-day horizon
+  covers W35 to W39 (16,692 repositories).

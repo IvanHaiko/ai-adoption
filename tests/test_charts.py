@@ -34,18 +34,24 @@ def test_the_curve_uses_one_fixed_cohort():
     assert curve["share_by_day"] == sorted(curve["share_by_day"]), "cumulative, never falls"
 
 
-def test_a_week_still_inside_its_follow_up_is_not_drawn():
-    metrics = [
-        {"first_seen_week": "2026-W36", "horizon_days": 14, "cohort_size": 100,
-         "eligible_count": 100, "top_entry_count": 4},
-        {"first_seen_week": "2026-W35", "horizon_days": 14, "cohort_size": 50,
-         "eligible_count": 50, "top_entry_count": 1},
-        {"first_seen_week": "2026-W44", "horizon_days": 14, "cohort_size": 80,
-         "eligible_count": 30, "top_entry_count": 3},
-        {"first_seen_week": "2026-W36", "horizon_days": 7, "cohort_size": 100,
-         "eligible_count": 100, "top_entry_count": 2},
+def _weekly_repo(repo_id, week, entered, eligible=True):
+    return {"hf_repo_id": repo_id, "primary_cohort": True, "first_seen_week": week,
+            "eligible_14d": eligible, "top_entry_by_14d": entered}
+
+
+def test_weekly_rates_split_gguf_and_drop_a_week_still_inside_its_follow_up():
+    rows = [
+        _weekly_repo("a/model-GGUF", "2026-W36", True),
+        _weekly_repo("b/model-gguf", "2026-W36", False),
+        _weekly_repo("c/model", "2026-W36", False),
+        _weekly_repo("d/model", "2026-W35", True),
+        # GGUF side complete, the rest not: the whole week must go.
+        _weekly_repo("e/model-GGUF", "2026-W44", True),
+        _weekly_repo("f/model", "2026-W44", None, eligible=False),
     ]
-    weeks = weekly_rates(metrics, 14)
+    weeks = weekly_rates(rows, 14)
 
     assert [w["week"] for w in weeks] == ["2026-W35", "2026-W36"]
-    assert [w["rate"] for w in weeks] == [0.02, 0.04]
+    assert weeks[1]["gguf"] == {"eligible": 2, "entered": 1, "rate": 0.5}
+    assert weeks[1]["other"] == {"eligible": 1, "entered": 0, "rate": 0.0}
+    assert weeks[1]["all"]["eligible"] == 3

@@ -14,3 +14,4 @@
 # Format:  YYYY-MM-DD  leg  reason
 
 2026-11-08  arxiv  ReadTimeout on all four runs; window 2026-11-07..2026-11-08 re-harvested into data/backfill/arxiv/2026-11-07_2026-11-08/ on 2026-11-13: ok, 0 records (weekend)
+2026-12-18  arxiv  ReadTimeout; window 2026-12-17..2026-12-18 re-harvested into data/backfill/arxiv/2026-12-17_2026-12-18/ on 2026-12-27: ok, 1960 records

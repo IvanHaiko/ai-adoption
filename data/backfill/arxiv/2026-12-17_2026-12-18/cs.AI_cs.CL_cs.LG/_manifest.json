@@ -1,0 +1,23 @@
+{
+  "collected_at": "2026-12-27T23:08:49+00:00",
+  "leg": {
+    "api": "https://oaipmh.arxiv.org/oai",
+    "bytes_raw": 8713196,
+    "bytes_stored": 2111850,
+    "category_counts": {
+      "cs.AI": 795,
+      "cs.CL": 331,
+      "cs.LG": 834
+    },
+    "completed_at": "2026-12-27T23:08:49+00:00",
+    "date_from": "2026-12-17",
+    "date_until": "2026-12-18",
+    "file": "arxiv.jsonl.gz",
+    "metadata_prefix": "arXiv",
+    "pages": 3,
+    "rows": 1960,
+    "sha256_raw": "0b284a41c42bcfbcfc7686dc2caca8c5d4550e7ca74d311f251d6f82f410b101",
+    "status": "ok"
+  },
+  "mode": "retrospective_oai_datestamp_backfill"
+}
