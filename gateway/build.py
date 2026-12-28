@@ -148,7 +148,7 @@ def normalize(body, manifest):
         if key in keys:
             raise ValueError(f"duplicate observation: {key}")
         keys.add(key)
-        if isinstance(value, bool) or not isinstance(value, (int, float)):
+        if isinstance(value, bool) or not isinstance(value, int | float):
             raise ValueError("usage value must be numeric")
         if not math.isfinite(value) or value < 0 or (unit == "percent" and value > 100):
             raise ValueError("invalid usage value")
