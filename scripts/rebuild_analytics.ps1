@@ -11,7 +11,7 @@ try {
         python -m gateway fetch --source vercel --start $gatewayStart --end $gatewayEnd
         if ($LASTEXITCODE) { throw 'Vercel fetch failed' }
     }
-    foreach ($module in @('silver', 'gold', 'analytics')) {
+    foreach ($module in @('silver', 'gold', 'analytics', 'analytics.breaks')) {
         python -m $module
         if ($LASTEXITCODE) { throw "$module failed" }
     }

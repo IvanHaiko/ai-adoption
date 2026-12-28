@@ -119,6 +119,7 @@ python -m silver                 # full replay: Bronze -> Silver Parquet + DQ re
 python -m gold                   # deterministic lifecycle and cohort rebuild
 python -m scripts.make_charts    # README charts and charts.json from Silver and Gold
 python -m analytics              # coverage, identity mismatches and hosting marts
+python -m analytics.breaks       # days on which a popularity metric itself broke
 python -m gateway build          # normalize previously archived gateway exports
 python -m gateway.pipeline --offline # core report from existing archives
 python -m scripts.flagship_report # cards for explicitly linked API models

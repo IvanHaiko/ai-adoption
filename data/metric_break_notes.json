@@ -1,0 +1,44 @@
+[
+ {
+  "metric": "downloads_30d",
+  "group": "other",
+  "date_from": "2026-08-10",
+  "date_to": "2026-08-10",
+  "direction": "down",
+  "cause_status": "reported",
+  "cause": "vLLM checks its cache first, so loading an already cached model no longer counts as a download. Reported by Interconnects, not confirmed in the Hugging Face documentation.",
+  "evidence_url": "https://interconnects.ai/p/can-you-trust-hugging-face-downloads",
+  "recorded_at": "2026-12-28"
+ },
+ {
+  "metric": "downloads_30d",
+  "group": "other",
+  "date_from": "2026-09-30",
+  "date_to": "2026-09-30",
+  "direction": "down",
+  "cause_status": "reported",
+  "cause": "Transformers adopts the same cache check. Reported by Interconnects, not confirmed in the Hugging Face documentation.",
+  "evidence_url": "https://interconnects.ai/p/can-you-trust-hugging-face-downloads",
+  "recorded_at": "2026-12-28"
+ },
+ {
+  "metric": "provider_catalogue_repos",
+  "date_from": "2026-11-25",
+  "date_to": "2026-11-25",
+  "direction": "down",
+  "cause_status": "source_side",
+  "cause": "The Hugging Face API returned an empty provider list for every chat model from 2026-11-25 to 2026-11-30. A huggingface_hub pull request describes the same day as a likely server-side regression. The archived responses are intact; the mappings were never sent and cannot be recovered.",
+  "recorded_at": "2026-12-28",
+  "evidence_url": "https://github.com/huggingface/huggingface_hub/pull/5436"
+ },
+ {
+  "metric": "provider_catalogue_repos",
+  "date_from": "2026-12-01",
+  "date_to": "2026-12-01",
+  "direction": "down",
+  "cause_status": "source_side",
+  "cause": "Hugging Face moved language-model routing to OpenRouter (announced 2026-11-16). The API now lists chat models served through OpenRouter instead of each provider's own catalogue. From this day the field is not independent of OpenRouter.",
+  "evidence_url": "https://github.com/huggingface/hub-docs/pull/3073",
+  "recorded_at": "2026-12-28"
+ }
+]

@@ -30,3 +30,36 @@ The source archive, Silver and Gold are never changed by this command.
 
 Tests: `pytest -q tests/test_analytics.py` verifies missing days, fixed membership,
 identity mismatches, distinct providers, unknown state and tampering rejection.
+
+## Metric break journal
+
+`python -m analytics.breaks` reads Silver and writes
+`data/analytics/metric_breaks.parquet`: the days on which a popularity metric
+itself moved, one row per day, metric, group and direction. Check it before
+reading any Hugging Face trend. It says *that* a metric broke, not why.
+
+| Metric | Group | A day is a break when |
+|---|---|---|
+| `downloads_30d` | GGUF or other × size class | the share of repositories that moved 10% (and at least 20 downloads) in one day is 10 points above its median over the previous 14 observed days |
+| `top5000_entry_bar` | all | the downloads of the last repository in the top-5000 change by 10% in one day |
+| `provider_catalogue_repos` | all | the number of repositories with a declared provider changes by 50%, or the list is empty |
+
+- Only repositories at least 30 days old count, in groups of 30 or more. Each is
+  compared with itself on the previous day, so a changed sample is not a break.
+- `scope = single_author` means one author owns at least half of the moved
+  repositories. That is news about the author, not about the metric.
+- `echo_of_date` links a fall to the rise about 30 days earlier: a burst leaves
+  the rolling window and looks like lost demand.
+- `cause_status` is `unexplained` unless `data/metric_break_notes.json` holds a
+  reviewed note: `source_side` for a change at the source, `reported` for a cause
+  known from a secondary source. A note without a measured break gets its own row
+  with `detection = documented`.
+- Slow drift does not trip the detector. Small repositories are followed daily
+  only since the fixed cohort started on 2026-10-16, so earlier breaks among them
+  are not visible.
+
+**`hosting_day` changes meaning on 2026-12-01.** Hugging Face moved language-model
+routing to OpenRouter, and the API lists chat models served through it instead of
+each provider's own catalogue. The two sources are not independent after that day.
+
+Tests: `pytest -q tests/test_breaks.py`.
